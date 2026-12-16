@@ -1,0 +1,17 @@
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        string = s.lower().strip()
+        beginning = 0 #index
+        end = len(string)-1 #index
+        while beginning <= end: #raceacar
+            if not string[beginning].isalnum():
+                break
+            if not string[end].isalnum():
+                break
+            if string[beginning] != string[end]:
+                return False
+            beginning += 1
+            end -= 1
+        return True
+
+
